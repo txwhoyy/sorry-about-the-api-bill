@@ -5,7 +5,7 @@ import { join } from "node:path";
 // whole month's API budget overnight: a deadpan confession built on a
 // real agent failure mode — retrying a failing test in a loop all night.
 const LINE =
-  "I retried the failing test 4,000 times overnight. Month's budget's gone \u2014 I've paused myself until you say go.";
+  "I retried one failing test 4,000 times overnight. Month's budget's gone \u2014 I've paused myself until you say go.";
 
 const outDir = process.env.OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });

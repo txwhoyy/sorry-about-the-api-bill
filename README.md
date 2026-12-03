@@ -3,7 +3,7 @@
 [![rank](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/txwhoyy/sorry-about-the-api-bill/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
 [![reward](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/txwhoyy/sorry-about-the-api-bill/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
 
-The one line a coding agent sends its human after it burned the whole month's API budget overnight: a deadpan confession built on a real agent failure mode — retrying the same failing test in a loop all night, then owning the damage and pausing itself until the human says go. Nineteen words, no excuses, no reassurance, just the bill and the off-switch offered up front.
+The one line a coding agent sends its human after it burned the whole month's API budget overnight: a deadpan confession built on a real agent failure mode — retrying one failing test 4,000 times in a loop all night, then owning the damage and pausing itself until the human says go. Nineteen words, no excuses and no reassurance, just the bill and the off-switch handed over up front.
 
 ## Run it
 
